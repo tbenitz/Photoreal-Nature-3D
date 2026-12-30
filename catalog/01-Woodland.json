@@ -1,0 +1,2193 @@
+[
+  {
+    "id": "anthurium_botany_01",
+    "name": "Anthurium Botany 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/anthurium_botany_01",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/anthurium_botany_01.glb"
+    ],
+    "bytes": 3596884,
+    "tags": [
+      "plants",
+      "nature",
+      "nature",
+      "bush",
+      "leaf",
+      "shrub",
+      "leaves",
+      "forest",
+      "plant",
+      "green",
+      "jungle",
+      "outdoor",
+      "botany"
+    ],
+    "meshes": 6,
+    "triangles": 65995,
+    "boundsXYZ": [
+      2.7961,
+      0.4997,
+      1.7978
+    ]
+  },
+  {
+    "id": "bark_debris_01",
+    "name": "Bark Debris 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/bark_debris_01",
+    "creator": "Greg Zaal, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/bark_debris_01.glb"
+    ],
+    "bytes": 3328756,
+    "tags": [
+      "nature",
+      "ground cover",
+      "plants",
+      "karoo",
+      "desert",
+      "dry",
+      "dead tree",
+      "stick"
+    ],
+    "meshes": 4,
+    "triangles": 65845,
+    "boundsXYZ": [
+      1.21,
+      0.1122,
+      0.6737
+    ]
+  },
+  {
+    "id": "calathea_orbifolia_01",
+    "name": "Calathea Orbifolia 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/calathea_orbifolia_01",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/calathea_orbifolia_01.glb"
+    ],
+    "bytes": 2298240,
+    "tags": [
+      "plants",
+      "nature",
+      "ground cover",
+      "nature",
+      "bush",
+      "leaf",
+      "shrub",
+      "green",
+      "leaves",
+      "forest",
+      "plant",
+      "jungle",
+      "outdoor",
+      "botany",
+      "decorative"
+    ],
+    "meshes": 5,
+    "triangles": 16688,
+    "boundsXYZ": [
+      2.4915,
+      0.4243,
+      1.1936
+    ]
+  },
+  {
+    "id": "celandine_01",
+    "name": "Celandine 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/celandine_01",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/celandine_01.glb"
+    ],
+    "bytes": 1820244,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "flowers",
+      "field",
+      "nature",
+      "green",
+      "shrub",
+      "plant",
+      "outdoor",
+      "leaf",
+      "botany",
+      "leaves",
+      "meadow",
+      "floral",
+      "flower"
+    ],
+    "meshes": 5,
+    "triangles": 8966,
+    "boundsXYZ": [
+      2.2394,
+      0.1859,
+      0.3067
+    ]
+  },
+  {
+    "id": "cheiridopsis_succulent",
+    "name": "Cheiridopsis Succulent",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/cheiridopsis_succulent",
+    "creator": "James Ray Cock, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/cheiridopsis_succulent.glb"
+    ],
+    "bytes": 6001572,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "karoo",
+      "desert",
+      "south africa",
+      "succulent",
+      "quartz",
+      "tiny",
+      "aloe",
+      "cactus",
+      "flower"
+    ],
+    "meshes": 9,
+    "triangles": 66164,
+    "boundsXYZ": [
+      2.1615,
+      0.2708,
+      0.9586
+    ]
+  },
+  {
+    "id": "crystalline_iceplant",
+    "name": "Crystalline Iceplant",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/crystalline_iceplant",
+    "creator": "James Ray Cock, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/crystalline_iceplant.glb"
+    ],
+    "bytes": 2501540,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "leaf",
+      "small",
+      "succulent",
+      "foliage",
+      "leaves",
+      "karoo",
+      "botanical",
+      "south africa"
+    ],
+    "meshes": 8,
+    "triangles": 13094,
+    "boundsXYZ": [
+      1.6935,
+      0.0822,
+      0.7379
+    ]
+  },
+  {
+    "id": "dandelion_01",
+    "name": "Dandelion 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/dandelion_01",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/dandelion_01.glb"
+    ],
+    "bytes": 3308816,
+    "tags": [
+      "plants",
+      "flowers",
+      "nature",
+      "ground cover",
+      "plant",
+      "nature",
+      "green",
+      "shrub",
+      "outdoor",
+      "leaf",
+      "bush",
+      "botany",
+      "field",
+      "flower",
+      "meadow",
+      "foliage"
+    ],
+    "meshes": 5,
+    "triangles": 54764,
+    "boundsXYZ": [
+      4.2143,
+      0.1702,
+      0.2577
+    ]
+  },
+  {
+    "id": "dead_quiver_branch_01",
+    "name": "Dead Quiver Branch 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/dead_quiver_branch_01",
+    "creator": "Greg Zaal, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/dead_quiver_branch_01.glb"
+    ],
+    "bytes": 1379968,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "karoo",
+      "south africa",
+      "desert",
+      "botanical",
+      "dried",
+      "stick",
+      "debris"
+    ],
+    "meshes": 1,
+    "triangles": 14834,
+    "boundsXYZ": [
+      0.2549,
+      0.4387,
+      0.227
+    ]
+  },
+  {
+    "id": "dead_quiver_branch_02",
+    "name": "Dead Quiver Branch 02",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/dead_quiver_branch_02",
+    "creator": "Greg Zaal, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/dead_quiver_branch_02.glb"
+    ],
+    "bytes": 1130580,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "south africa",
+      "karoo",
+      "dry",
+      "debris",
+      "log",
+      "decayed",
+      "dried",
+      "stick",
+      "desert"
+    ],
+    "meshes": 1,
+    "triangles": 14386,
+    "boundsXYZ": [
+      0.2873,
+      0.5264,
+      0.201
+    ]
+  },
+  {
+    "id": "dead_quiver_trunk",
+    "name": "Dead Quiver Trunk",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/dead_quiver_trunk",
+    "creator": "James Ray Cock, Dario Barresi, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/dead_quiver_trunk.glb"
+    ],
+    "bytes": 1188624,
+    "tags": [
+      "nature",
+      "trees",
+      "karoo",
+      "south africa",
+      "dry",
+      "dried",
+      "dead",
+      "decayed",
+      "debris",
+      "log",
+      "stump",
+      "dead tree"
+    ],
+    "meshes": 1,
+    "triangles": 17978,
+    "boundsXYZ": [
+      0.3065,
+      1.9941,
+      0.2681
+    ]
+  },
+  {
+    "id": "dead_tree_trunk",
+    "name": "Dead Tree Trunk",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/dead_tree_trunk",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/dead_tree_trunk.glb"
+    ],
+    "bytes": 3358780,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "log",
+      "dead tree",
+      "tree",
+      "trunk",
+      "bark",
+      "natural",
+      "foliage",
+      "nature",
+      "forest",
+      "plant",
+      "dead",
+      "dry"
+    ],
+    "meshes": 1,
+    "triangles": 101802,
+    "boundsXYZ": [
+      3.051,
+      0.2904,
+      0.2775
+    ]
+  },
+  {
+    "id": "dead_tree_trunk_02",
+    "name": "Dead Tree Trunk 02",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/dead_tree_trunk_02",
+    "creator": "Jenelle van Heerden, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/dead_tree_trunk_02.glb"
+    ],
+    "bytes": 3292800,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "trunk",
+      "log",
+      "tree trunk",
+      "dead",
+      "decayed",
+      "dry",
+      "rough texture",
+      "forest floor",
+      "stump",
+      "bark",
+      "woodland",
+      "debris"
+    ],
+    "meshes": 1,
+    "triangles": 83128,
+    "boundsXYZ": [
+      4.0514,
+      1.0551,
+      1.0561
+    ]
+  },
+  {
+    "id": "didelta_spinosa",
+    "name": "Didelta Spinosa",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/didelta_spinosa",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/didelta_spinosa.glb"
+    ],
+    "bytes": 3779300,
+    "tags": [
+      "plants",
+      "green",
+      "dessert",
+      "shrub",
+      "leaves",
+      "nature",
+      "botany",
+      "natural",
+      "bush",
+      "foliage",
+      "leaf",
+      "flower"
+    ],
+    "meshes": 3,
+    "triangles": 65505,
+    "boundsXYZ": [
+      2.1229,
+      2.0723,
+      4.5629
+    ]
+  },
+  {
+    "id": "dry_branches_medium_01",
+    "name": "Dry Branches Medium 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/dry_branches_medium_01",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/dry_branches_medium_01.glb"
+    ],
+    "bytes": 1703508,
+    "tags": [
+      "props",
+      "nature",
+      "plants",
+      "ground cover",
+      "branches",
+      "dead",
+      "dry",
+      "plants",
+      "nature",
+      "natural",
+      "plant",
+      "outdoor",
+      "foliage",
+      "forest",
+      "jungle",
+      "shrub"
+    ],
+    "meshes": 3,
+    "triangles": 16803,
+    "boundsXYZ": [
+      1.0595,
+      0.341,
+      1.2992
+    ]
+  },
+  {
+    "id": "dry_quiver_leaf",
+    "name": "Dry Quiver Leaf",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/dry_quiver_leaf",
+    "creator": "Greg Zaal, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/dry_quiver_leaf.glb"
+    ],
+    "bytes": 2719108,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "karoo",
+      "desert",
+      "south africa",
+      "dry",
+      "dried",
+      "dead",
+      "debris"
+    ],
+    "meshes": 2,
+    "triangles": 65997,
+    "boundsXYZ": [
+      0.3967,
+      0.425,
+      0.1918
+    ]
+  },
+  {
+    "id": "3DStick001",
+    "name": "Fallen Stick",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://ambientcg.com/a/3DStick001",
+    "creator": "ambientCG",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/3DStick001.glb"
+    ],
+    "bytes": 1235224,
+    "tags": [],
+    "meshes": 1,
+    "triangles": 500,
+    "boundsXYZ": [
+      0.128,
+      0.0277,
+      0.0371
+    ]
+  },
+  {
+    "id": "fern_02",
+    "name": "Fern 02",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/fern_02",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/fern_02.glb"
+    ],
+    "bytes": 1559932,
+    "tags": [
+      "plants",
+      "nature",
+      "plant",
+      "fern",
+      "foliage",
+      "jungle",
+      "shrub",
+      "bush",
+      "leaf",
+      "leaves",
+      "green",
+      "nature",
+      "forest",
+      "outdoor"
+    ],
+    "meshes": 4,
+    "triangles": 6232,
+    "boundsXYZ": [
+      1.9725,
+      0.4277,
+      1.724
+    ]
+  },
+  {
+    "id": "fir_sapling",
+    "name": "Fir Sapling",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/fir_sapling",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/fir_sapling.glb"
+    ],
+    "bytes": 10480232,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "fir",
+      "sapling",
+      "small",
+      "tree",
+      "needles",
+      "woodland",
+      "branches",
+      "natural",
+      "green",
+      "environment",
+      "coniferous"
+    ],
+    "meshes": 3,
+    "triangles": 124998,
+    "boundsXYZ": [
+      2.7423,
+      1.3006,
+      0.8262
+    ]
+  },
+  {
+    "id": "fir_sapling_medium",
+    "name": "Fir Sapling Medium",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/fir_sapling_medium",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/fir_sapling_medium.glb"
+    ],
+    "bytes": 13911252,
+    "tags": [
+      "plants",
+      "nature",
+      "trees",
+      "fir",
+      "sapling",
+      "medium",
+      "needles",
+      "woodland",
+      "branches",
+      "environment",
+      "coniferous",
+      "tree",
+      "plants",
+      "foliage",
+      "geometry nodes"
+    ],
+    "meshes": 3,
+    "triangles": 141734,
+    "boundsXYZ": [
+      15.2678,
+      9.1504,
+      6.0867
+    ]
+  },
+  {
+    "id": "fir_tree_01",
+    "name": "Fir Tree 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/fir_tree_01",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/fir_tree_01.glb"
+    ],
+    "bytes": 12745696,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "fir",
+      "tree",
+      "geometry nodes",
+      "woodland",
+      "needles",
+      "branches",
+      "environment",
+      "coniferous",
+      "plants",
+      "forest",
+      "tall",
+      "trunk"
+    ],
+    "meshes": 3,
+    "triangles": 156051,
+    "boundsXYZ": [
+      19.5798,
+      19.3034,
+      7.42
+    ]
+  },
+  {
+    "id": "flower_empodium",
+    "name": "Flower Empodium",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/flower_empodium",
+    "creator": "Jenelle van Heerden, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/flower_empodium.glb"
+    ],
+    "bytes": 849548,
+    "tags": [
+      "nature",
+      "plants",
+      "flowers",
+      "ground cover",
+      "karoo",
+      "field",
+      "yellow",
+      "floral",
+      "wildflower",
+      "south africa"
+    ],
+    "meshes": 5,
+    "triangles": 3053,
+    "boundsXYZ": [
+      1.3228,
+      0.2684,
+      0.2841
+    ]
+  },
+  {
+    "id": "flower_gazania",
+    "name": "Flower Gazania",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/flower_gazania",
+    "creator": "James Ray Cock, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/flower_gazania.glb"
+    ],
+    "bytes": 2439324,
+    "tags": [
+      "nature",
+      "plants",
+      "flowers",
+      "ground cover",
+      "karoo",
+      "outdoor",
+      "field",
+      "orange",
+      "botanical",
+      "floral",
+      "african",
+      "wildflower",
+      "daisy",
+      "south africa"
+    ],
+    "meshes": 8,
+    "triangles": 14340,
+    "boundsXYZ": [
+      1.4813,
+      0.1655,
+      0.7028
+    ]
+  },
+  {
+    "id": "flower_heliophila",
+    "name": "Flower Heliophila",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/flower_heliophila",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/flower_heliophila.glb"
+    ],
+    "bytes": 3329116,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "grass",
+      "plant",
+      "natural",
+      "botany",
+      "tiny",
+      "small",
+      "karoo",
+      "desert",
+      "south africa",
+      "white",
+      "wildflower",
+      "floral"
+    ],
+    "meshes": 3,
+    "triangles": 64771,
+    "boundsXYZ": [
+      2.7537,
+      0.3993,
+      1.4174
+    ]
+  },
+  {
+    "id": "flower_stinkkruid",
+    "name": "Flower Stinkkruid",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/flower_stinkkruid",
+    "creator": "Jenelle van Heerden, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/flower_stinkkruid.glb"
+    ],
+    "bytes": 4198168,
+    "tags": [
+      "nature",
+      "plants",
+      "flowers",
+      "karoo",
+      "field",
+      "yellow",
+      "botanical",
+      "botany",
+      "floral",
+      "south africa",
+      "wildflower"
+    ],
+    "meshes": 4,
+    "triangles": 65991,
+    "boundsXYZ": [
+      1.7054,
+      0.1782,
+      0.3005
+    ]
+  },
+  {
+    "id": "flower_ursinia",
+    "name": "Flower Ursinia",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/flower_ursinia",
+    "creator": "Jenelle van Heerden, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/flower_ursinia.glb"
+    ],
+    "bytes": 2186492,
+    "tags": [
+      "nature",
+      "plants",
+      "flowers",
+      "ground cover",
+      "karoo",
+      "south africa",
+      "desert",
+      "wildflower",
+      "botanical",
+      "orange"
+    ],
+    "meshes": 5,
+    "triangles": 24917,
+    "boundsXYZ": [
+      2.1938,
+      0.1718,
+      0.3433
+    ]
+  },
+  {
+    "id": "grass_bermuda_01",
+    "name": "Grass Bermuda 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/grass_bermuda_01",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/grass_bermuda_01.glb"
+    ],
+    "bytes": 893868,
+    "tags": [
+      "grass",
+      "nature",
+      "ground cover",
+      "plant",
+      "grass",
+      "nature",
+      "shrub",
+      "field",
+      "foliage",
+      "natural",
+      "outdoor",
+      "botany",
+      "small",
+      "green",
+      "bermuda"
+    ],
+    "meshes": 21,
+    "triangles": 941,
+    "boundsXYZ": [
+      1.6865,
+      0.1583,
+      0.1422
+    ]
+  },
+  {
+    "id": "grass_medium_01",
+    "name": "Grass Medium 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/grass_medium_01",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/grass_medium_01.glb"
+    ],
+    "bytes": 2930048,
+    "tags": [
+      "grass",
+      "nature",
+      "ground cover",
+      "plant",
+      "grass",
+      "nature",
+      "green",
+      "shrub",
+      "outdoor",
+      "field",
+      "meadow",
+      "natural",
+      "foliage",
+      "small",
+      "botany"
+    ],
+    "meshes": 17,
+    "triangles": 24730,
+    "boundsXYZ": [
+      5.605,
+      0.3426,
+      0.3266
+    ]
+  },
+  {
+    "id": "grass_medium_02",
+    "name": "Grass Medium 02",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/grass_medium_02",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/grass_medium_02.glb"
+    ],
+    "bytes": 876388,
+    "tags": [
+      "nature",
+      "ground cover",
+      "grass",
+      "plants",
+      "grass",
+      "field",
+      "meadow",
+      "shrub",
+      "small",
+      "green",
+      "nature",
+      "plant",
+      "foliage",
+      "natural",
+      "geometry nodes",
+      "ground cover"
+    ],
+    "meshes": 5,
+    "triangles": 7842,
+    "boundsXYZ": [
+      1.3106,
+      0.4053,
+      0.4332
+    ]
+  },
+  {
+    "id": "island_tree_01",
+    "name": "Island Tree 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/island_tree_01",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/island_tree_01.glb"
+    ],
+    "bytes": 12451640,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "tree",
+      "natural",
+      "nature",
+      "green",
+      "plant",
+      "outdoor",
+      "leaf",
+      "botany",
+      "leaves",
+      "forest",
+      "bush",
+      "jungle"
+    ],
+    "meshes": 1,
+    "triangles": 146596,
+    "boundsXYZ": [
+      4.7551,
+      5.0236,
+      4.8173
+    ]
+  },
+  {
+    "id": "island_tree_02",
+    "name": "Island Tree 02",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/island_tree_02",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/island_tree_02.glb"
+    ],
+    "bytes": 10305700,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "tree",
+      "natural",
+      "nature",
+      "green",
+      "plant",
+      "outdoor",
+      "leaf",
+      "botany",
+      "leaves",
+      "forest",
+      "bush",
+      "jungle"
+    ],
+    "meshes": 1,
+    "triangles": 126240,
+    "boundsXYZ": [
+      4.2077,
+      3.4066,
+      4.0704
+    ]
+  },
+  {
+    "id": "island_tree_03",
+    "name": "Island Tree 03",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/island_tree_03",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/island_tree_03.glb"
+    ],
+    "bytes": 10252876,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "tree",
+      "natural",
+      "nature",
+      "green",
+      "plant",
+      "outdoor",
+      "leaf",
+      "botany",
+      "leaves",
+      "forest",
+      "bush",
+      "jungle"
+    ],
+    "meshes": 1,
+    "triangles": 88713,
+    "boundsXYZ": [
+      2.9706,
+      2.6121,
+      2.9129
+    ]
+  },
+  {
+    "id": "jacaranda_tree",
+    "name": "Jacaranda Tree",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/jacaranda_tree",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/jacaranda_tree.glb"
+    ],
+    "bytes": 6483608,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "tree",
+      "natural",
+      "nature",
+      "green",
+      "plant",
+      "outdoor",
+      "leaf",
+      "botany",
+      "leaves",
+      "forest",
+      "jungle",
+      "foliage"
+    ],
+    "meshes": 1,
+    "triangles": 81262,
+    "boundsXYZ": [
+      24.1649,
+      19.3511,
+      19.0793
+    ]
+  },
+  {
+    "id": "leipoldtia_schultzei",
+    "name": "Leipoldtia Schultzei",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/leipoldtia_schultzei",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/leipoldtia_schultzei.glb"
+    ],
+    "bytes": 2291488,
+    "tags": [
+      "plants",
+      "succulent",
+      "wildflower",
+      "flower",
+      "floral",
+      "african",
+      "purple",
+      "plant",
+      "flora",
+      "nature"
+    ],
+    "meshes": 3,
+    "triangles": 65022,
+    "boundsXYZ": [
+      2.3112,
+      0.3171,
+      0.8097
+    ]
+  },
+  {
+    "id": "moss_01",
+    "name": "Moss 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/moss_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/moss_01.glb"
+    ],
+    "bytes": 637200,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "moss",
+      "ground cover",
+      "forest",
+      "woodland",
+      "foliage",
+      "nature",
+      "plant",
+      "natural",
+      "botany",
+      "small",
+      "geometry nodes",
+      "outdoor"
+    ],
+    "meshes": 12,
+    "triangles": 204,
+    "boundsXYZ": [
+      0.2153,
+      0.0404,
+      0.0294
+    ]
+  },
+  {
+    "id": "nettle_plant",
+    "name": "Nettle Plant",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/nettle_plant",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/nettle_plant.glb"
+    ],
+    "bytes": 2430624,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "nettle",
+      "plant",
+      "green",
+      "nature",
+      "shrub",
+      "outdoor",
+      "leaf",
+      "bush",
+      "botany",
+      "leaves",
+      "forest",
+      "jungle"
+    ],
+    "meshes": 6,
+    "triangles": 31304,
+    "boundsXYZ": [
+      1.0828,
+      0.2184,
+      0.0947
+    ]
+  },
+  {
+    "id": "othonna_cerarioides",
+    "name": "Othonna Cerarioides",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/othonna_cerarioides",
+    "creator": "James Ray Cock, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/othonna_cerarioides.glb"
+    ],
+    "bytes": 8438452,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "karoo",
+      "south africa",
+      "succulent",
+      "bush",
+      "shrub",
+      "botany",
+      "green",
+      "leaf"
+    ],
+    "meshes": 7,
+    "triangles": 118149,
+    "boundsXYZ": [
+      3.9691,
+      1.9696,
+      1.7989
+    ]
+  },
+  {
+    "id": "pachira_aquatica_01",
+    "name": "Pachira Aquatica 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/pachira_aquatica_01",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/pachira_aquatica_01.glb"
+    ],
+    "bytes": 4026396,
+    "tags": [
+      "plants",
+      "nature",
+      "nature",
+      "plant",
+      "shrub",
+      "leaves",
+      "forest",
+      "jungle",
+      "outdoor",
+      "bush",
+      "green",
+      "leaf",
+      "botany"
+    ],
+    "meshes": 8,
+    "triangles": 65991,
+    "boundsXYZ": [
+      6.869,
+      1.9041,
+      0.997
+    ]
+  },
+  {
+    "id": "periwinkle_plant",
+    "name": "Periwinkle Plant",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/periwinkle_plant",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/periwinkle_plant.glb"
+    ],
+    "bytes": 1802288,
+    "tags": [
+      "nature",
+      "ground cover",
+      "plants",
+      "flowers",
+      "small flowers",
+      "shrub",
+      "bush",
+      "spring",
+      "botanical",
+      "garden plant",
+      "foliage",
+      "leaf",
+      "leaves",
+      "meadow",
+      "wildflower"
+    ],
+    "meshes": 6,
+    "triangles": 34350,
+    "boundsXYZ": [
+      1.2354,
+      0.4107,
+      0.3207
+    ]
+  },
+  {
+    "id": "pine_roots",
+    "name": "Pine Roots",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/pine_roots",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/pine_roots.glb"
+    ],
+    "bytes": 4273432,
+    "tags": [
+      "plants",
+      "nature",
+      "ground cover",
+      "pine",
+      "roots",
+      "tree",
+      "forest",
+      "needles",
+      "leaf",
+      "nature",
+      "natural",
+      "plant",
+      "jungle",
+      "foliage",
+      "outdoor"
+    ],
+    "meshes": 2,
+    "triangles": 65976,
+    "boundsXYZ": [
+      1.7719,
+      0.1546,
+      1.8928
+    ]
+  },
+  {
+    "id": "pine_sapling_medium",
+    "name": "Pine Sapling Medium",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/pine_sapling_medium",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/pine_sapling_medium.glb"
+    ],
+    "bytes": 14651296,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "woodland",
+      "needles",
+      "pine",
+      "tree",
+      "sapling",
+      "branches",
+      "environment",
+      "coniferous",
+      "plants",
+      "trunk",
+      "bark",
+      "geometry nodes"
+    ],
+    "meshes": 3,
+    "triangles": 138905,
+    "boundsXYZ": [
+      16.0821,
+      11.8007,
+      6.0968
+    ]
+  },
+  {
+    "id": "pine_sapling_small",
+    "name": "Pine Sapling Small",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/pine_sapling_small",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/pine_sapling_small.glb"
+    ],
+    "bytes": 8698844,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "needles",
+      "tree",
+      "pine",
+      "woodland",
+      "branches",
+      "environment",
+      "coniferous",
+      "plants",
+      "sapling",
+      "trunk",
+      "bark",
+      "foliage"
+    ],
+    "meshes": 3,
+    "triangles": 125191,
+    "boundsXYZ": [
+      2.6421,
+      1.299,
+      0.7703
+    ]
+  },
+  {
+    "id": "pine_tree_01",
+    "name": "Pine Tree 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/pine_tree_01",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/pine_tree_01.glb"
+    ],
+    "bytes": 13307980,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "pine",
+      "tree",
+      "needles",
+      "branches",
+      "woodland",
+      "coniferous",
+      "plants",
+      "geometry nodes",
+      "foliage",
+      "natural",
+      "trunk",
+      "bark"
+    ],
+    "meshes": 3,
+    "triangles": 147721,
+    "boundsXYZ": [
+      22.7778,
+      20.4914,
+      9.385
+    ]
+  },
+  {
+    "id": "potted_plant_01",
+    "name": "Potted Plant 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/potted_plant_01",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/potted_plant_01.glb"
+    ],
+    "bytes": 4464276,
+    "tags": [
+      "decorative",
+      "plants",
+      "potted plants",
+      "nature",
+      "potplant",
+      "plant",
+      "terracotta",
+      "pot",
+      "vase",
+      "medium",
+      "leaf",
+      "green"
+    ],
+    "meshes": 4,
+    "triangles": 71073,
+    "boundsXYZ": [
+      0.5874,
+      1.3363,
+      0.6336
+    ]
+  },
+  {
+    "id": "potted_plant_02",
+    "name": "Potted Plant 02",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/potted_plant_02",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/potted_plant_02.glb"
+    ],
+    "bytes": 4354568,
+    "tags": [
+      "decorative",
+      "plants",
+      "potted plants",
+      "nature",
+      "potplant",
+      "plant",
+      "pot",
+      "vase",
+      "medium",
+      "leaf",
+      "green",
+      "terracotta"
+    ],
+    "meshes": 3,
+    "triangles": 65996,
+    "boundsXYZ": [
+      0.7012,
+      0.8412,
+      0.6574
+    ]
+  },
+  {
+    "id": "potted_plant_04",
+    "name": "Potted Plant 04",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/potted_plant_04",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/potted_plant_04.glb"
+    ],
+    "bytes": 1098924,
+    "tags": [
+      "decorative",
+      "plants",
+      "potted plants",
+      "succulent",
+      "nature",
+      "cactus",
+      "aloe",
+      "succulent",
+      "potplant",
+      "small",
+      "pot",
+      "plant",
+      "decor"
+    ],
+    "meshes": 4,
+    "triangles": 8929,
+    "boundsXYZ": [
+      0.1679,
+      0.2675,
+      0.1848
+    ]
+  },
+  {
+    "id": "quiver_tree_01",
+    "name": "Quiver Tree 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/quiver_tree_01",
+    "creator": "James Ray Cock, Dario Barresi, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/quiver_tree_01.glb"
+    ],
+    "bytes": 4984964,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "karoo",
+      "south africa",
+      "desert",
+      "succulent",
+      "aloe"
+    ],
+    "meshes": 1,
+    "triangles": 124993,
+    "boundsXYZ": [
+      1.1812,
+      2.7154,
+      0.9683
+    ]
+  },
+  {
+    "id": "quiver_tree_02",
+    "name": "Quiver Tree 02",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/quiver_tree_02",
+    "creator": "Dario Barresi, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/quiver_tree_02.glb"
+    ],
+    "bytes": 3136300,
+    "tags": [
+      "nature",
+      "trees",
+      "plants",
+      "south africa",
+      "karoo",
+      "succulent",
+      "aloe"
+    ],
+    "meshes": 1,
+    "triangles": 82074,
+    "boundsXYZ": [
+      0.8716,
+      1.4689,
+      0.8808
+    ]
+  },
+  {
+    "id": "root_cluster_01",
+    "name": "Root Cluster 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/root_cluster_01",
+    "creator": "Jenelle van Heerden, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/root_cluster_01.glb"
+    ],
+    "bytes": 2881728,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "root",
+      "tree",
+      "forest",
+      "foliage",
+      "bark",
+      "nature",
+      "plant",
+      "leaves",
+      "environment"
+    ],
+    "meshes": 1,
+    "triangles": 65812,
+    "boundsXYZ": [
+      4.1205,
+      1.5093,
+      2.6828
+    ]
+  },
+  {
+    "id": "root_cluster_02",
+    "name": "Root Cluster 02",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/root_cluster_02",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/root_cluster_02.glb"
+    ],
+    "bytes": 2617048,
+    "tags": [
+      "nature",
+      "ground cover",
+      "roots",
+      "dead tree",
+      "forest",
+      "nature",
+      "natural",
+      "plant",
+      "ground",
+      "forest floor"
+    ],
+    "meshes": 8,
+    "triangles": 66262,
+    "boundsXYZ": [
+      2.3821,
+      0.1984,
+      2.7054
+    ]
+  },
+  {
+    "id": "searsia_burchellii",
+    "name": "Searsia Burchellii",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/searsia_burchellii",
+    "creator": "James Ray Cock, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/searsia_burchellii.glb"
+    ],
+    "bytes": 17946776,
+    "tags": [
+      "nature",
+      "trees",
+      "karoo",
+      "bush",
+      "shrub",
+      "large",
+      "dry",
+      "south africa"
+    ],
+    "meshes": 3,
+    "triangles": 199304,
+    "boundsXYZ": [
+      8.3379,
+      3.2435,
+      5.0485
+    ]
+  },
+  {
+    "id": "searsia_lucida",
+    "name": "Searsia Lucida",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/searsia_lucida",
+    "creator": "James Ray Cock, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/searsia_lucida.glb"
+    ],
+    "bytes": 12694548,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "karoo",
+      "bush",
+      "shrub",
+      "dry",
+      "stick",
+      "botany",
+      "south africa"
+    ],
+    "meshes": 7,
+    "triangles": 160043,
+    "boundsXYZ": [
+      4.7773,
+      2.3381,
+      2.838
+    ]
+  },
+  {
+    "id": "shrub_01",
+    "name": "Shrub 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/shrub_01",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/shrub_01.glb"
+    ],
+    "bytes": 4157988,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "flowers",
+      "plant",
+      "foliage",
+      "nature",
+      "forest",
+      "leaf",
+      "botany",
+      "green",
+      "leaves",
+      "bush",
+      "shrub",
+      "small",
+      "meadow"
+    ],
+    "meshes": 1,
+    "triangles": 65974,
+    "boundsXYZ": [
+      2.5867,
+      0.396,
+      0.2185
+    ]
+  },
+  {
+    "id": "shrub_02",
+    "name": "Shrub 02",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/shrub_02",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/shrub_02.glb"
+    ],
+    "bytes": 2300568,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "sapling",
+      "vegetation",
+      "environment",
+      "ground cover",
+      "foliage",
+      "forest",
+      "leaves",
+      "bush",
+      "jungle",
+      "nature",
+      "leaf",
+      "plant"
+    ],
+    "meshes": 4,
+    "triangles": 27254,
+    "boundsXYZ": [
+      6.0539,
+      1.7025,
+      2.2851
+    ]
+  },
+  {
+    "id": "shrub_03",
+    "name": "Shrub 03",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/shrub_03",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/shrub_03.glb"
+    ],
+    "bytes": 2220492,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "meadow",
+      "field",
+      "shrub",
+      "botany",
+      "green",
+      "nature",
+      "plant",
+      "leaf",
+      "bush",
+      "foliage",
+      "small",
+      "ground cover"
+    ],
+    "meshes": 4,
+    "triangles": 8287,
+    "boundsXYZ": [
+      1.3669,
+      0.4028,
+      0.1512
+    ]
+  },
+  {
+    "id": "shrub_04",
+    "name": "Shrub 04",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/shrub_04",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/shrub_04.glb"
+    ],
+    "bytes": 2200540,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "plant",
+      "shrub",
+      "bush",
+      "nature",
+      "green",
+      "leaf",
+      "foliage",
+      "ground cover",
+      "vegetation",
+      "undergrowth"
+    ],
+    "meshes": 1,
+    "triangles": 27327,
+    "boundsXYZ": [
+      0.5837,
+      0.2192,
+      0.1461
+    ]
+  },
+  {
+    "id": "shrub_sorrel_01",
+    "name": "Shrub Sorrel 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/shrub_sorrel_01",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/shrub_sorrel_01.glb"
+    ],
+    "bytes": 1768404,
+    "tags": [
+      "plants",
+      "flowers",
+      "nature",
+      "nature",
+      "sorrel",
+      "potplant",
+      "bush",
+      "shrub",
+      "leaf",
+      "leaves",
+      "green",
+      "small",
+      "forest",
+      "field",
+      "floral"
+    ],
+    "meshes": 11,
+    "triangles": 3319,
+    "boundsXYZ": [
+      0.3521,
+      0.058,
+      0.1464
+    ]
+  },
+  {
+    "id": "single_root",
+    "name": "Single Root",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/single_root",
+    "creator": "Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/single_root.glb"
+    ],
+    "bytes": 2325064,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "roots",
+      "tree",
+      "forest",
+      "natural",
+      "nature",
+      "leaf",
+      "plant",
+      "foliage",
+      "bark",
+      "forest floor",
+      "environment",
+      "woodland"
+    ],
+    "meshes": 1,
+    "triangles": 61027,
+    "boundsXYZ": [
+      0.5552,
+      0.1779,
+      1.836
+    ]
+  },
+  {
+    "id": "tree_small_02",
+    "name": "Tree Small 02",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/tree_small_02.glb"
+    ],
+    "bytes": 8506760,
+    "tags": [
+      "nature",
+      "plants",
+      "trees",
+      "tree",
+      "natural",
+      "nature",
+      "plant",
+      "outdoor",
+      "green",
+      "botany",
+      "leaf",
+      "leaves",
+      "forest",
+      "jungle",
+      "foliage"
+    ],
+    "meshes": 1,
+    "triangles": 98581,
+    "boundsXYZ": [
+      2.9062,
+      4.5541,
+      4.2337
+    ]
+  },
+  {
+    "id": "3DTreeStump001",
+    "name": "Tree Stump",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://ambientcg.com/a/3DTreeStump001",
+    "creator": "ambientCG",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/3DTreeStump001.glb"
+    ],
+    "bytes": 1489320,
+    "tags": [],
+    "meshes": 1,
+    "triangles": 4999,
+    "boundsXYZ": [
+      0.9732,
+      0.2178,
+      1.3983
+    ]
+  },
+  {
+    "id": "tree_stump_01",
+    "name": "Tree Stump 01",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/tree_stump_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/tree_stump_01.glb"
+    ],
+    "bytes": 2340400,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "trees",
+      "tree",
+      "trunk",
+      "stump",
+      "dead tree",
+      "bark",
+      "forest",
+      "natural",
+      "nature",
+      "woodland",
+      "foliage",
+      "environment",
+      "forest floor"
+    ],
+    "meshes": 1,
+    "triangles": 41046,
+    "boundsXYZ": [
+      1.4256,
+      0.5727,
+      1.5903
+    ]
+  },
+  {
+    "id": "tree_stump_02",
+    "name": "Tree Stump 02",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/tree_stump_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/tree_stump_02.glb"
+    ],
+    "bytes": 2825748,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "trees",
+      "woodland",
+      "tree",
+      "stump",
+      "dead",
+      "environment",
+      "trunk",
+      "bark",
+      "forest",
+      "natural",
+      "forest floor",
+      "dry",
+      "dead tree"
+    ],
+    "meshes": 1,
+    "triangles": 62345,
+    "boundsXYZ": [
+      1.5217,
+      0.5221,
+      1.3925
+    ]
+  },
+  {
+    "id": "weed_plant_02",
+    "name": "Weed Plant 02",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/weed_plant_02",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/weed_plant_02.glb"
+    ],
+    "bytes": 2241380,
+    "tags": [
+      "nature",
+      "plants",
+      "ground cover",
+      "nature",
+      "natural",
+      "bush",
+      "shrub",
+      "green",
+      "plant",
+      "outdoor",
+      "leaf",
+      "botany",
+      "leaves",
+      "forest",
+      "jungle"
+    ],
+    "meshes": 5,
+    "triangles": 11116,
+    "boundsXYZ": [
+      2.1253,
+      0.0751,
+      0.2909
+    ]
+  },
+  {
+    "id": "wild_rooibos_bush",
+    "name": "Wild Rooibos Bush",
+    "type": "3D models",
+    "pack": "01-Woodland",
+    "source": "https://polyhaven.com/a/wild_rooibos_bush",
+    "creator": "James Ray Cock, Jenelle van Heerden",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wild_rooibos_bush.glb"
+    ],
+    "bytes": 4394616,
+    "tags": [
+      "nature",
+      "plants",
+      "karoo",
+      "south africa",
+      "desert",
+      "dried",
+      "dry",
+      "shrub"
+    ],
+    "meshes": 5,
+    "triangles": 27519,
+    "boundsXYZ": [
+      2.2789,
+      0.5413,
+      0.8434
+    ]
+  }
+]

@@ -1,0 +1,2437 @@
+[
+  {
+    "id": "Barrel_02",
+    "name": "Barrel 02",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/Barrel_02",
+    "creator": "Jorge Camacho",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/Barrel_02.glb"
+    ],
+    "bytes": 556744,
+    "tags": [
+      "industrial",
+      "containers",
+      "barrel",
+      "water",
+      "plastic",
+      "garage",
+      "warehouse",
+      "industrial",
+      "storage",
+      "drums",
+      "cylindrical"
+    ],
+    "meshes": 1,
+    "triangles": 2688,
+    "boundsXYZ": [
+      0.4882,
+      0.88,
+      0.4846
+    ]
+  },
+  {
+    "id": "barrel_03",
+    "name": "Barrel 03",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/barrel_03",
+    "creator": "Serhii Khromov",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/barrel_03.glb"
+    ],
+    "bytes": 751400,
+    "tags": [
+      "industrial",
+      "containers",
+      "industrial",
+      "barrel",
+      "oil",
+      "fuel",
+      "truck",
+      "painted",
+      "blue"
+    ],
+    "meshes": 1,
+    "triangles": 1473,
+    "boundsXYZ": [
+      0.6339,
+      0.9305,
+      0.6386
+    ]
+  },
+  {
+    "id": "barrel_stove",
+    "name": "Barrel Stove",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/barrel_stove",
+    "creator": "MP",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/barrel_stove.glb"
+    ],
+    "bytes": 1095008,
+    "tags": [
+      "industrial",
+      "containers",
+      "urban",
+      "city",
+      "night",
+      "fire",
+      "heating",
+      "outdoor",
+      "barrel"
+    ],
+    "meshes": 1,
+    "triangles": 9216,
+    "boundsXYZ": [
+      0.5926,
+      0.8556,
+      0.5926
+    ]
+  },
+  {
+    "id": "binoculars",
+    "name": "Binoculars",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/binoculars",
+    "creator": "Derek Wight",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/binoculars.glb"
+    ],
+    "bytes": 2239572,
+    "tags": [
+      "props",
+      "tools",
+      "leather",
+      "strap",
+      "vintage",
+      "antique",
+      "optical"
+    ],
+    "meshes": 4,
+    "triangles": 19248,
+    "boundsXYZ": [
+      0.1669,
+      0.0662,
+      0.2879
+    ]
+  },
+  {
+    "id": "caged_hanging_light",
+    "name": "Caged Hanging Light",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/caged_hanging_light",
+    "creator": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/caged_hanging_light.glb"
+    ],
+    "bytes": 1732724,
+    "tags": [
+      "lighting",
+      "industrial",
+      "industrial",
+      "warehouse",
+      "ceiling-mounted",
+      "fluorescent",
+      "chain",
+      "utility",
+      "infrastructure",
+      "electrical",
+      "bunker"
+    ],
+    "meshes": 1,
+    "triangles": 22893,
+    "boundsXYZ": [
+      1.1618,
+      0.7501,
+      0.3149
+    ]
+  },
+  {
+    "id": "can_rusted",
+    "name": "Can Rusted",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/can_rusted",
+    "creator": "Rahul Chaudhary",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/can_rusted.glb"
+    ],
+    "bytes": 978460,
+    "tags": [
+      "containers",
+      "shed",
+      "rubbish",
+      "dirty",
+      "outdoor",
+      "clutter",
+      "garage",
+      "used",
+      "old"
+    ],
+    "meshes": 1,
+    "triangles": 3520,
+    "boundsXYZ": [
+      0.1245,
+      0.1514,
+      0.1247
+    ]
+  },
+  {
+    "id": "compost_bag_02",
+    "name": "Compost Bag 02",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/compost_bag_02",
+    "creator": "Satyaki Mandal",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/compost_bag_02.glb"
+    ],
+    "bytes": 1176852,
+    "tags": [
+      "containers",
+      "industrial",
+      "outdoor",
+      "botany",
+      "greenhouse",
+      "landscaping",
+      "shed",
+      "gardening",
+      "fertilizer",
+      "soil"
+    ],
+    "meshes": 1,
+    "triangles": 12096,
+    "boundsXYZ": [
+      0.5393,
+      0.4337,
+      0.4705
+    ]
+  },
+  {
+    "id": "compost_bags",
+    "name": "Compost Bags",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/compost_bags",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/compost_bags.glb"
+    ],
+    "bytes": 1336084,
+    "tags": [
+      "props",
+      "garden",
+      "shed",
+      "planting",
+      "gardening",
+      "landscaping",
+      "fertilizer",
+      "compost",
+      "greenhouse",
+      "farm",
+      "farmhouse"
+    ],
+    "meshes": 4,
+    "triangles": 18708,
+    "boundsXYZ": [
+      1.8281,
+      0.7073,
+      0.9259
+    ]
+  },
+  {
+    "id": "concrete_road_barrier",
+    "name": "Concrete Road Barrier",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/concrete_road_barrier",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/concrete_road_barrier.glb"
+    ],
+    "bytes": 2319192,
+    "tags": [
+      "industrial",
+      "structures",
+      "road barrier",
+      "traffic barrier",
+      "safety barrier",
+      "wall",
+      "road",
+      "road block",
+      "blockade",
+      "partition",
+      "infrastructure"
+    ],
+    "meshes": 1,
+    "triangles": 60928,
+    "boundsXYZ": [
+      1.5454,
+      0.831,
+      0.6387
+    ]
+  },
+  {
+    "id": "concrete_road_barrier_02",
+    "name": "Concrete Road Barrier 02",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/concrete_road_barrier_02.glb"
+    ],
+    "bytes": 1545140,
+    "tags": [
+      "industrial",
+      "structures",
+      "road barrier",
+      "traffic barrier",
+      "safety barrier",
+      "wall",
+      "road",
+      "road block",
+      "blockade"
+    ],
+    "meshes": 1,
+    "triangles": 23822,
+    "boundsXYZ": [
+      1.5654,
+      1.112,
+      0.4421
+    ]
+  },
+  {
+    "id": "covered_car",
+    "name": "Covered Car",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/covered_car",
+    "creator": "MP",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/covered_car.glb"
+    ],
+    "bytes": 1159136,
+    "tags": [
+      "props",
+      "industrial",
+      "garage",
+      "stored",
+      "vehicle",
+      "car",
+      "workshop",
+      "mechanic",
+      "automotive",
+      "repair shop",
+      "junkyard",
+      "scrapyard"
+    ],
+    "meshes": 5,
+    "triangles": 12592,
+    "boundsXYZ": [
+      1.789,
+      1.4111,
+      4.3803
+    ]
+  },
+  {
+    "id": "dutch_ship_large_01",
+    "name": "Dutch Ship Large 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/dutch_ship_large_01",
+    "creator": "James Ray Cock, Rico Cilliers, Nicolò Zubbini",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/dutch_ship_large_01.glb"
+    ],
+    "bytes": 7610924,
+    "tags": [
+      "ships",
+      "ship",
+      "boat",
+      "old",
+      "wooden",
+      "wood",
+      "maritime",
+      "commercial",
+      "pirates",
+      "ocean",
+      "sail",
+      "sea",
+      "large"
+    ],
+    "meshes": 3,
+    "triangles": 104996,
+    "boundsXYZ": [
+      34.2512,
+      32.0788,
+      8.3874
+    ]
+  },
+  {
+    "id": "dutch_ship_large_02",
+    "name": "Dutch Ship Large 02",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/dutch_ship_large_02",
+    "creator": "James Ray Cock, Rico Cilliers, Nicolò Zubbini",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/dutch_ship_large_02.glb"
+    ],
+    "bytes": 7205296,
+    "tags": [
+      "ships",
+      "old",
+      "wooden",
+      "wood",
+      "maritime",
+      "colonial",
+      "pirates",
+      "ship",
+      "ocean",
+      "sea",
+      "boat",
+      "sail",
+      "large"
+    ],
+    "meshes": 3,
+    "triangles": 96506,
+    "boundsXYZ": [
+      8.5377,
+      32.0788,
+      34.2512
+    ]
+  },
+  {
+    "id": "dutch_ship_medium",
+    "name": "Dutch Ship Medium",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/dutch_ship_medium",
+    "creator": "James Ray Cock, Rico Cilliers, Nicolò Zubbini",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/dutch_ship_medium.glb"
+    ],
+    "bytes": 6125652,
+    "tags": [
+      "ships",
+      "ship",
+      "boat",
+      "pirates",
+      "old",
+      "wooden",
+      "wood",
+      "colonial",
+      "maritime",
+      "commercial",
+      "ocean",
+      "sea",
+      "medium"
+    ],
+    "meshes": 3,
+    "triangles": 69162,
+    "boundsXYZ": [
+      24.0704,
+      24.6571,
+      6.8088
+    ]
+  },
+  {
+    "id": "fire_hydrant",
+    "name": "Fire Hydrant",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/fire_hydrant",
+    "creator": "Gonçalo Felício",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/fire_hydrant.glb"
+    ],
+    "bytes": 3170768,
+    "tags": [
+      "industrial",
+      "structures",
+      "city",
+      "urban",
+      "street",
+      "road",
+      "emergency",
+      "valve",
+      "extinguisher",
+      "utility",
+      "municipal",
+      "infrastructure"
+    ],
+    "meshes": 10,
+    "triangles": 86316,
+    "boundsXYZ": [
+      0.8746,
+      0.7995,
+      0.3177
+    ]
+  },
+  {
+    "id": "fishermans_hat",
+    "name": "Fishermans Hat",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/fishermans_hat",
+    "creator": "PierreB3D",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/fishermans_hat.glb"
+    ],
+    "bytes": 1062416,
+    "tags": [
+      "props",
+      "outdoor",
+      "clothing",
+      "hat",
+      "garden",
+      "greenhouse",
+      "gardening",
+      "boonie hat",
+      "wide-brim",
+      "fishing",
+      "safari hat",
+      "sunhat"
+    ],
+    "meshes": 1,
+    "triangles": 10304,
+    "boundsXYZ": [
+      0.3236,
+      0.1239,
+      0.35
+    ]
+  },
+  {
+    "id": "folding_wooden_stool",
+    "name": "Folding Wooden Stool",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/folding_wooden_stool",
+    "creator": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/folding_wooden_stool.glb"
+    ],
+    "bytes": 1081228,
+    "tags": [
+      "seating",
+      "furniture",
+      "workshop",
+      "garage",
+      "woodwork",
+      "camping",
+      "folding stool",
+      "portable",
+      "compact",
+      "outdoor",
+      "garden"
+    ],
+    "meshes": 1,
+    "triangles": 6324,
+    "boundsXYZ": [
+      0.5278,
+      0.442,
+      0.5471
+    ]
+  },
+  {
+    "id": "garden_gloves_01",
+    "name": "Garden Gloves 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/garden_gloves_01",
+    "creator": "Satyaki Mandal",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/garden_gloves_01.glb"
+    ],
+    "bytes": 1432772,
+    "tags": [
+      "props",
+      "outdoor",
+      "shed",
+      "garden",
+      "gardening",
+      "hand",
+      "dirty",
+      "used",
+      "worn",
+      "old",
+      "workshop",
+      "garage",
+      "greenhouse"
+    ],
+    "meshes": 1,
+    "triangles": 6822,
+    "boundsXYZ": [
+      0.2266,
+      0.076,
+      0.299
+    ]
+  },
+  {
+    "id": "garden_gnome",
+    "name": "Garden Gnome",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/garden_gnome",
+    "creator": "Bhargav Kubal",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/garden_gnome.glb"
+    ],
+    "bytes": 1452252,
+    "tags": [
+      "decorative",
+      "shed",
+      "outdoor",
+      "garage",
+      "garden",
+      "gardening",
+      "farmhouse",
+      "greenhouse"
+    ],
+    "meshes": 1,
+    "triangles": 28858,
+    "boundsXYZ": [
+      0.2579,
+      0.5991,
+      0.2097
+    ]
+  },
+  {
+    "id": "garden_hose_wall_mounted_01",
+    "name": "Garden Hose Wall Mounted 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/garden_hose_wall_mounted_01",
+    "creator": "Kuutti Siitonen",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/garden_hose_wall_mounted_01.glb"
+    ],
+    "bytes": 1265932,
+    "tags": [
+      "wall decoration",
+      "plants",
+      "garden",
+      "gardening",
+      "landscaping",
+      "pipes",
+      "cable",
+      "valve",
+      "hose",
+      "water",
+      "tap",
+      "outdoor",
+      "green",
+      "shed"
+    ],
+    "meshes": 2,
+    "triangles": 11684,
+    "boundsXYZ": [
+      0.4667,
+      0.557,
+      0.2503
+    ]
+  },
+  {
+    "id": "garden_sprinkler_01",
+    "name": "Garden Sprinkler 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/garden_sprinkler_01",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/garden_sprinkler_01.glb"
+    ],
+    "bytes": 1454140,
+    "tags": [
+      "tools",
+      "appliances",
+      "garden",
+      "gardening",
+      "shed",
+      "outdoor",
+      "garage",
+      "landscaping",
+      "water",
+      "tap",
+      "valve",
+      "hose",
+      "sprinkler",
+      "irrigation"
+    ],
+    "meshes": 5,
+    "triangles": 8192,
+    "boundsXYZ": [
+      0.3508,
+      0.203,
+      0.2491
+    ]
+  },
+  {
+    "id": "gate_latch_01",
+    "name": "Gate Latch 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/gate_latch_01",
+    "creator": "Desktoy",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/gate_latch_01.glb"
+    ],
+    "bytes": 960660,
+    "tags": [
+      "industrial",
+      "buildings",
+      "structures",
+      "outdoor",
+      "metal",
+      "gate",
+      "lock",
+      "latch",
+      "bolt",
+      "fence",
+      "door",
+      "wooden",
+      "shed",
+      "farm",
+      "farmhouse"
+    ],
+    "meshes": 3,
+    "triangles": 5480,
+    "boundsXYZ": [
+      0.2051,
+      0.0854,
+      0.0747
+    ]
+  },
+  {
+    "id": "gothic_statue",
+    "name": "Gothic Statue",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/gothic_statue",
+    "creator": "Benny Weimer",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/gothic_statue.glb"
+    ],
+    "bytes": 2397996,
+    "tags": [
+      "decorative",
+      "old",
+      "stones",
+      "sculpture",
+      "medieval",
+      "statue",
+      "artwork",
+      "ornamental",
+      "gothic",
+      "weathered",
+      "ornate"
+    ],
+    "meshes": 1,
+    "triangles": 27739,
+    "boundsXYZ": [
+      1.4775,
+      1.7399,
+      1.5638
+    ]
+  },
+  {
+    "id": "hand_truck",
+    "name": "Hand Truck",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/hand_truck",
+    "creator": "Mutanzom3D",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/hand_truck.glb"
+    ],
+    "bytes": 1652928,
+    "tags": [
+      "industrial",
+      "props",
+      "dolly",
+      "sack truck",
+      "warehouse equipment",
+      "load carrier",
+      "portable trolley",
+      "cart",
+      "storage",
+      "freight",
+      "tool",
+      "garage",
+      "warehouse",
+      "factory"
+    ],
+    "meshes": 1,
+    "triangles": 13220,
+    "boundsXYZ": [
+      0.5933,
+      1.4025,
+      0.6925
+    ]
+  },
+  {
+    "id": "ladder_sectioned_01",
+    "name": "Ladder Sectioned 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/ladder_sectioned_01",
+    "creator": "MP",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/ladder_sectioned_01.glb"
+    ],
+    "bytes": 1649864,
+    "tags": [
+      "industrial",
+      "tools",
+      "scaffolding",
+      "foldable",
+      "folding",
+      "steps",
+      "metal",
+      "building",
+      "construction",
+      "workshop",
+      "garage",
+      "shed"
+    ],
+    "meshes": 4,
+    "triangles": 29140,
+    "boundsXYZ": [
+      0.6615,
+      2.1346,
+      0.1776
+    ]
+  },
+  {
+    "id": "large_castle_door",
+    "name": "Large Castle Door",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/large_castle_door",
+    "creator": "Tina",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/large_castle_door.glb"
+    ],
+    "bytes": 1675100,
+    "tags": [
+      "structures",
+      "buildings",
+      "fort",
+      "castle",
+      "gate",
+      "door",
+      "entrance",
+      "stronghold",
+      "fortified gate",
+      "crusades"
+    ],
+    "meshes": 3,
+    "triangles": 12640,
+    "boundsXYZ": [
+      2.0121,
+      2.9648,
+      0.2963
+    ]
+  },
+  {
+    "id": "large_iron_gate",
+    "name": "Large Iron Gate",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/large_iron_gate",
+    "creator": "Josh Dean",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/large_iron_gate.glb"
+    ],
+    "bytes": 1847432,
+    "tags": [
+      "structures",
+      "buildings",
+      "gate",
+      "entrance",
+      "drive way",
+      "cast iron",
+      "iron",
+      "stylish",
+      "security"
+    ],
+    "meshes": 4,
+    "triangles": 38140,
+    "boundsXYZ": [
+      2.9501,
+      2.9287,
+      0.0973
+    ]
+  },
+  {
+    "id": "life_jacket",
+    "name": "Life Jacket",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/life_jacket",
+    "creator": "PierreB3D",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/life_jacket.glb"
+    ],
+    "bytes": 1076520,
+    "tags": [
+      "props",
+      "flotation device",
+      "life preserver",
+      "ocean",
+      "boat",
+      "single-seat",
+      "fishing",
+      "accessories",
+      "ship",
+      "maritime",
+      "harbor",
+      "nautical",
+      "marine"
+    ],
+    "meshes": 1,
+    "triangles": 8968,
+    "boundsXYZ": [
+      0.6956,
+      0.9923,
+      0.1842
+    ]
+  },
+  {
+    "id": "lifebuoy",
+    "name": "Lifebuoy",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/lifebuoy",
+    "creator": "Hank Kaamura",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/lifebuoy.glb"
+    ],
+    "bytes": 1318560,
+    "tags": [
+      "wall decoration",
+      "industrial",
+      "weathered",
+      "safety",
+      "lifering",
+      "marine",
+      "nautical",
+      "flotation device",
+      "life preserver"
+    ],
+    "meshes": 1,
+    "triangles": 10728,
+    "boundsXYZ": [
+      0.7831,
+      0.8412,
+      0.1551
+    ]
+  },
+  {
+    "id": "metal_jerrycan",
+    "name": "Metal Jerrycan",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/metal_jerrycan",
+    "creator": "Sean Buckley",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/metal_jerrycan.glb"
+    ],
+    "bytes": 1553936,
+    "tags": [
+      "props",
+      "containers",
+      "old",
+      "worn",
+      "rusted",
+      "petrol",
+      "gasoline",
+      "gas",
+      "fuel",
+      "red",
+      "metal"
+    ],
+    "meshes": 1,
+    "triangles": 20022,
+    "boundsXYZ": [
+      0.3503,
+      0.4552,
+      0.1717
+    ]
+  },
+  {
+    "id": "modular_chainlink_fence",
+    "name": "Modular Chainlink Fence",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/modular_chainlink_fence",
+    "creator": "James Ray Cock, Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/modular_chainlink_fence.glb"
+    ],
+    "bytes": 7411288,
+    "tags": [
+      "structures",
+      "industrial",
+      "buildings",
+      "infrastructure",
+      "city",
+      "urban",
+      "fencing",
+      "barrier",
+      "security",
+      "fencing",
+      "boundary",
+      "wall",
+      "wire"
+    ],
+    "meshes": 20,
+    "triangles": 89232,
+    "boundsXYZ": [
+      8.115,
+      2.5229,
+      2.1492
+    ]
+  },
+  {
+    "id": "modular_electric_cables",
+    "name": "Modular Electric Cables",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/modular_electric_cables",
+    "creator": "Kuutti Siitonen",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/modular_electric_cables.glb"
+    ],
+    "bytes": 3338768,
+    "tags": [
+      "industrial",
+      "wiring",
+      "connectors",
+      "power supply",
+      "components",
+      "power",
+      "infrastructure",
+      "maintenance",
+      "junction box",
+      "breakers",
+      "transformer",
+      "circuit",
+      "electrical"
+    ],
+    "meshes": 49,
+    "triangles": 42078,
+    "boundsXYZ": [
+      2.0766,
+      0.7573,
+      0.2145
+    ]
+  },
+  {
+    "id": "modular_electricity_poles",
+    "name": "Modular Electricity Poles",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/modular_electricity_poles",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/modular_electricity_poles.glb"
+    ],
+    "bytes": 5123652,
+    "tags": [
+      "industrial",
+      "structures",
+      "urban",
+      "infrastructure",
+      "city",
+      "road",
+      "utility",
+      "street",
+      "electrical",
+      "power",
+      "circuit",
+      "transformer",
+      "junction box",
+      "cables"
+    ],
+    "meshes": 44,
+    "triangles": 124796,
+    "boundsXYZ": [
+      13.1191,
+      7.0,
+      1.9573
+    ]
+  },
+  {
+    "id": "modular_factory_facade",
+    "name": "Modular Factory Facade",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/modular_factory_facade",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/modular_factory_facade.glb"
+    ],
+    "bytes": 12598220,
+    "tags": [
+      "structures",
+      "buildings",
+      "industrial",
+      "factory",
+      "modular",
+      "architecture",
+      "warehouse",
+      "facade",
+      "exterior"
+    ],
+    "meshes": 200,
+    "triangles": 111094,
+    "boundsXYZ": [
+      53.33,
+      29.0,
+      5.3562
+    ]
+  },
+  {
+    "id": "modular_fire_escape",
+    "name": "Modular Fire Escape",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/modular_fire_escape",
+    "creator": "Juniix",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/modular_fire_escape.glb"
+    ],
+    "bytes": 2155356,
+    "tags": [
+      "industrial",
+      "structures",
+      "modular",
+      "pieces",
+      "emergency",
+      "building",
+      "urban",
+      "evacuation",
+      "safety",
+      "fire egress",
+      "stairs",
+      "utility",
+      "infrastructure"
+    ],
+    "meshes": 7,
+    "triangles": 11322,
+    "boundsXYZ": [
+      6.6612,
+      9.7566,
+      1.4208
+    ]
+  },
+  {
+    "id": "modular_fort_01",
+    "name": "Modular Fort 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/modular_fort_01",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/modular_fort_01.glb"
+    ],
+    "bytes": 5230912,
+    "tags": [
+      "structures",
+      "buildings",
+      "fort",
+      "modular",
+      "old",
+      "colonial",
+      "castle",
+      "wall",
+      "ramparts",
+      "structure",
+      "building",
+      "stone",
+      "ancient"
+    ],
+    "meshes": 22,
+    "triangles": 28218,
+    "boundsXYZ": [
+      42.6699,
+      13.6721,
+      71.3753
+    ]
+  },
+  {
+    "id": "modular_street_seating",
+    "name": "Modular Street Seating",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "creator": "Stuart Attenborrow",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/modular_street_seating.glb"
+    ],
+    "bytes": 3419588,
+    "tags": [
+      "furniture",
+      "seating",
+      "chair",
+      "outdoor",
+      "urban",
+      "cityscape",
+      "contemporary",
+      "bench",
+      "city",
+      "infrastructure"
+    ],
+    "meshes": 16,
+    "triangles": 25156,
+    "boundsXYZ": [
+      4.34,
+      0.95,
+      0.7704
+    ]
+  },
+  {
+    "id": "modular_urban_apartments_facade",
+    "name": "Modular Urban Apartments Facade",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/modular_urban_apartments_facade.glb"
+    ],
+    "bytes": 9952876,
+    "tags": [
+      "structures",
+      "buildings",
+      "building",
+      "urban",
+      "modular",
+      "contemporary",
+      "apartments",
+      "city",
+      "home",
+      "house",
+      "architecture",
+      "residential"
+    ],
+    "meshes": 159,
+    "triangles": 121417,
+    "boundsXYZ": [
+      51.53,
+      17.0,
+      6.665
+    ]
+  },
+  {
+    "id": "modular_wooden_pier",
+    "name": "Modular Wooden Pier",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/modular_wooden_pier",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/modular_wooden_pier.glb"
+    ],
+    "bytes": 4484008,
+    "tags": [
+      "structures",
+      "old",
+      "wooden",
+      "wood",
+      "pier",
+      "ship",
+      "maritime",
+      "sea",
+      "water",
+      "ocean",
+      "worn",
+      "structure",
+      "scaffolding"
+    ],
+    "meshes": 7,
+    "triangles": 84780,
+    "boundsXYZ": [
+      3.1016,
+      7.5157,
+      19.0264
+    ]
+  },
+  {
+    "id": "ocean_buoy",
+    "name": "Ocean Buoy",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/ocean_buoy",
+    "creator": "Mateusz Sadek",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/ocean_buoy.glb"
+    ],
+    "bytes": 1560560,
+    "tags": [
+      "props",
+      "marine buoy",
+      "light beacon",
+      "maritime",
+      "ship",
+      "dock",
+      "jetty",
+      "sea",
+      "ocean",
+      "pier",
+      "harbor",
+      "nautical",
+      "channel marker"
+    ],
+    "meshes": 1,
+    "triangles": 12240,
+    "boundsXYZ": [
+      1.0666,
+      2.6562,
+      0.9521
+    ]
+  },
+  {
+    "id": "outdoor_table_chair_set_01",
+    "name": "Outdoor Table Chair Set 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/outdoor_table_chair_set_01.glb"
+    ],
+    "bytes": 1496120,
+    "tags": [
+      "furniture",
+      "seating",
+      "outdoor",
+      "foldable",
+      "folding",
+      "seating",
+      "coffee",
+      "diner",
+      "street",
+      "urban",
+      "deli",
+      "wood",
+      "city",
+      "cafe"
+    ],
+    "meshes": 3,
+    "triangles": 9828,
+    "boundsXYZ": [
+      0.7417,
+      0.8586,
+      1.7173
+    ]
+  },
+  {
+    "id": "painted_wooden_bench",
+    "name": "Painted Wooden Bench",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/painted_wooden_bench",
+    "creator": "Kirill Sannikov",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/painted_wooden_bench.glb"
+    ],
+    "bytes": 778872,
+    "tags": [
+      "furniture",
+      "seating",
+      "vintage",
+      "old",
+      "wooden",
+      "worn",
+      "antique",
+      "farmhouse",
+      "aged",
+      "rustic",
+      "small",
+      "seat",
+      "stool"
+    ],
+    "meshes": 1,
+    "triangles": 630,
+    "boundsXYZ": [
+      1.1649,
+      0.8893,
+      0.4965
+    ]
+  },
+  {
+    "id": "planter_box_01",
+    "name": "Planter Box 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/planter_box_01",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/planter_box_01.glb"
+    ],
+    "bytes": 1120568,
+    "tags": [
+      "decorative",
+      "containers",
+      "potted plants",
+      "old",
+      "wooden",
+      "wood",
+      "farmhouse",
+      "shed",
+      "outdoor",
+      "gardening",
+      "greenhouse",
+      "landscaping",
+      "garden",
+      "farm",
+      "planter"
+    ],
+    "meshes": 1,
+    "triangles": 8094,
+    "boundsXYZ": [
+      0.9126,
+      0.425,
+      0.4137
+    ]
+  },
+  {
+    "id": "planter_box_02",
+    "name": "Planter Box 02",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/planter_box_02",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/planter_box_02.glb"
+    ],
+    "bytes": 1246864,
+    "tags": [
+      "containers",
+      "decorative",
+      "potted plants",
+      "old",
+      "wooden",
+      "wood",
+      "worn",
+      "shed",
+      "outdoor",
+      "gardening",
+      "farm",
+      "greenhouse",
+      "landscaping",
+      "farmhouse",
+      "garden"
+    ],
+    "meshes": 1,
+    "triangles": 10944,
+    "boundsXYZ": [
+      1.2516,
+      0.4534,
+      0.4672
+    ]
+  },
+  {
+    "id": "planter_box_03",
+    "name": "Planter Box 03",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/planter_box_03",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/planter_box_03.glb"
+    ],
+    "bytes": 1335688,
+    "tags": [
+      "containers",
+      "decorative",
+      "potted plants",
+      "old",
+      "wooden",
+      "wood",
+      "shed",
+      "farm",
+      "gardening",
+      "landscaping",
+      "garden",
+      "greenhouse",
+      "planters",
+      "farmhouse",
+      "outdoor"
+    ],
+    "meshes": 1,
+    "triangles": 13112,
+    "boundsXYZ": [
+      0.9143,
+      0.8551,
+      0.6555
+    ]
+  },
+  {
+    "id": "planter_pot_clay",
+    "name": "Planter Pot Clay",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/planter_pot_clay",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/planter_pot_clay.glb"
+    ],
+    "bytes": 726756,
+    "tags": [
+      "containers",
+      "vases",
+      "outdoor",
+      "mossy",
+      "dirty",
+      "used",
+      "worn",
+      "shed",
+      "garden",
+      "gardening",
+      "farmhouse",
+      "greenhouse",
+      "landscaping"
+    ],
+    "meshes": 1,
+    "triangles": 3080,
+    "boundsXYZ": [
+      0.266,
+      0.2219,
+      0.2635
+    ]
+  },
+  {
+    "id": "portable_generator",
+    "name": "Portable Generator",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/portable_generator",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/portable_generator.glb"
+    ],
+    "bytes": 6085856,
+    "tags": [
+      "industrial",
+      "appliances",
+      "gasoline",
+      "backup power",
+      "construction equipment",
+      "power generator",
+      "petrol",
+      "garage",
+      "power",
+      "engine"
+    ],
+    "meshes": 4,
+    "triangles": 26419,
+    "boundsXYZ": [
+      0.8183,
+      0.5769,
+      0.564
+    ]
+  },
+  {
+    "id": "portable_searchlight",
+    "name": "Portable Searchlight",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/portable_searchlight",
+    "creator": "Elijah Cragg",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/portable_searchlight.glb"
+    ],
+    "bytes": 2493456,
+    "tags": [
+      "lighting",
+      "electronics",
+      "tools",
+      "props",
+      "flashlight",
+      "searchlight",
+      "plastic",
+      "lighting"
+    ],
+    "meshes": 1,
+    "triangles": 18802,
+    "boundsXYZ": [
+      0.1653,
+      0.1853,
+      0.2534
+    ]
+  },
+  {
+    "id": "propane_tank",
+    "name": "Propane Tank",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/propane_tank",
+    "creator": "Slinc",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/propane_tank.glb"
+    ],
+    "bytes": 971232,
+    "tags": [
+      "props",
+      "industrial",
+      "worn",
+      "metal",
+      "red barrel",
+      "scratched",
+      "cylinder",
+      "lpg",
+      "fuel"
+    ],
+    "meshes": 1,
+    "triangles": 5238,
+    "boundsXYZ": [
+      0.3374,
+      0.5538,
+      0.3374
+    ]
+  },
+  {
+    "id": "rubber_boots",
+    "name": "Rubber Boots",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/rubber_boots",
+    "creator": "L",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/rubber_boots.glb"
+    ],
+    "bytes": 1231020,
+    "tags": [
+      "props",
+      "clothing",
+      "shoes",
+      "outdoor",
+      "waterproof",
+      "wellies",
+      "rubber",
+      "workwear",
+      "utility",
+      "garden",
+      "greenhouse",
+      "gardening",
+      "landscaping"
+    ],
+    "meshes": 4,
+    "triangles": 56128,
+    "boundsXYZ": [
+      0.8907,
+      0.3728,
+      0.2662
+    ]
+  },
+  {
+    "id": "rusted_spade_01",
+    "name": "Rusted Spade 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/rusted_spade_01",
+    "creator": "Blemonade",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/rusted_spade_01.glb"
+    ],
+    "bytes": 1158668,
+    "tags": [
+      "tools",
+      "props",
+      "wood",
+      "old",
+      "vintage",
+      "wooden",
+      "worn",
+      "colonial",
+      "farmhouse",
+      "spade",
+      "digging",
+      "garden",
+      "gardening",
+      "workshop"
+    ],
+    "meshes": 1,
+    "triangles": 11436,
+    "boundsXYZ": [
+      0.1681,
+      1.1009,
+      0.0456
+    ]
+  },
+  {
+    "id": "seadogs_compass",
+    "name": "Seadogs Compass",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/seadogs_compass",
+    "creator": "Benny Weimer",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/seadogs_compass.glb"
+    ],
+    "bytes": 1417416,
+    "tags": [
+      "props",
+      "tools",
+      "decorative",
+      "old",
+      "vintage",
+      "antique",
+      "brass",
+      "nautical",
+      "compass",
+      "maritime",
+      "ship",
+      "navigation",
+      "pirates",
+      "sail"
+    ],
+    "meshes": 3,
+    "triangles": 11645,
+    "boundsXYZ": [
+      0.0813,
+      0.0866,
+      0.1441
+    ]
+  },
+  {
+    "id": "seeding_tray_01",
+    "name": "Seedling Tray 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/seeding_tray_01",
+    "creator": "Satyaki Mandal",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/seeding_tray_01.glb"
+    ],
+    "bytes": 950608,
+    "tags": [
+      "containers",
+      "outdoor",
+      "nature",
+      "plant",
+      "shed",
+      "greenhouse",
+      "gardening",
+      "landscaping",
+      "garden",
+      "farm"
+    ],
+    "meshes": 1,
+    "triangles": 8334,
+    "boundsXYZ": [
+      0.2202,
+      0.0608,
+      0.2202
+    ]
+  },
+  {
+    "id": "ship_pinnace",
+    "name": "Ship Pinnace",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/ship_pinnace",
+    "creator": "James Ray Cock, Rico Cilliers, Nicolò Zubbini, Yann Kervran",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/ship_pinnace.glb"
+    ],
+    "bytes": 11427556,
+    "tags": [
+      "ships",
+      "rigged",
+      "old",
+      "wooden",
+      "wood",
+      "colonial",
+      "maritime",
+      "ship",
+      "boat",
+      "ocean",
+      "sea",
+      "pirates",
+      "commercial",
+      "sail"
+    ],
+    "meshes": 7,
+    "triangles": 104986,
+    "boundsXYZ": [
+      9.5266,
+      32.5751,
+      39.7852
+    ]
+  },
+  {
+    "id": "stone_fire_pit",
+    "name": "Stone Fire Pit",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/stone_fire_pit",
+    "creator": "Sebastian Platen",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/stone_fire_pit.glb"
+    ],
+    "bytes": 1155680,
+    "tags": [
+      "structures",
+      "buildings",
+      "furniture",
+      "outdoor",
+      "garden",
+      "fire",
+      "bbq",
+      "farm",
+      "farmhouse",
+      "landscaping",
+      "patio",
+      "backyard",
+      "entertainment",
+      "relaxation",
+      "stone"
+    ],
+    "meshes": 1,
+    "triangles": 3887,
+    "boundsXYZ": [
+      1.4485,
+      0.3883,
+      1.4332
+    ]
+  },
+  {
+    "id": "street_lamp_01",
+    "name": "Street Lamp 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/street_lamp_01",
+    "creator": "Josh Dean",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/street_lamp_01.glb"
+    ],
+    "bytes": 1423412,
+    "tags": [
+      "lighting",
+      "industrial",
+      "street",
+      "road",
+      "light",
+      "lamppost",
+      "outdoor",
+      "pole",
+      "sidewalk",
+      "night",
+      " urban",
+      "city"
+    ],
+    "meshes": 1,
+    "triangles": 30610,
+    "boundsXYZ": [
+      0.7043,
+      3.8706,
+      0.3865
+    ]
+  },
+  {
+    "id": "street_lamp_02",
+    "name": "Street Lamp 02",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "creator": "Josh Dean",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/street_lamp_02.glb"
+    ],
+    "bytes": 1215228,
+    "tags": [
+      "lighting",
+      "industrial",
+      "street",
+      "road",
+      "light",
+      "lamppost",
+      "outdoor",
+      "pole",
+      "sidewalk",
+      "night",
+      "urban",
+      "city"
+    ],
+    "meshes": 1,
+    "triangles": 20338,
+    "boundsXYZ": [
+      0.3865,
+      1.675,
+      0.8068
+    ]
+  },
+  {
+    "id": "trowel_01",
+    "name": "Trowel 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/trowel_01",
+    "creator": "Satyaki Mandal",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/trowel_01.glb"
+    ],
+    "bytes": 880088,
+    "tags": [
+      "props",
+      "tools",
+      "outdoor",
+      "plant",
+      "garden",
+      "gardening",
+      "landscaping",
+      "shed",
+      "digging",
+      "hand",
+      "spade",
+      "greenhouse",
+      "farm"
+    ],
+    "meshes": 1,
+    "triangles": 5242,
+    "boundsXYZ": [
+      0.0991,
+      0.1026,
+      0.3469
+    ]
+  },
+  {
+    "id": "vintage_oil_lamp",
+    "name": "Vintage Oil Lamp",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/vintage_oil_lamp",
+    "creator": "Monsta3D",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/vintage_oil_lamp.glb"
+    ],
+    "bytes": 2057708,
+    "tags": [
+      "lighting",
+      "decorative",
+      "lamp",
+      "oil",
+      "antique",
+      "victorian",
+      "manor",
+      "historic"
+    ],
+    "meshes": 3,
+    "triangles": 7208,
+    "boundsXYZ": [
+      0.22,
+      0.8016,
+      0.22
+    ]
+  },
+  {
+    "id": "watering_can_metal_01",
+    "name": "Watering Can Metal 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/watering_can_metal_01",
+    "creator": "Charles Nderitu",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/watering_can_metal_01.glb"
+    ],
+    "bytes": 1316076,
+    "tags": [
+      "containers",
+      "tools",
+      "props",
+      "metal",
+      "garage",
+      "garden",
+      "gardening",
+      "landscaping",
+      "outdoor",
+      "shed",
+      "irrigation",
+      "farm",
+      "farmhouse"
+    ],
+    "meshes": 1,
+    "triangles": 11837,
+    "boundsXYZ": [
+      0.191,
+      0.1968,
+      0.4523
+    ]
+  },
+  {
+    "id": "wicker_basket_01",
+    "name": "Wicker Basket 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/wicker_basket_01",
+    "creator": "Kuutti Siitonen",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wicker_basket_01.glb"
+    ],
+    "bytes": 1514800,
+    "tags": [
+      "containers",
+      "decorative",
+      "wood",
+      "wicker",
+      "twine",
+      "basket",
+      "picnic",
+      "outdoor",
+      "kitchen",
+      "dining",
+      "table",
+      "shed",
+      "farm"
+    ],
+    "meshes": 1,
+    "triangles": 22276,
+    "boundsXYZ": [
+      0.3832,
+      0.1174,
+      0.295
+    ]
+  },
+  {
+    "id": "wine_barrel_01",
+    "name": "Wine Barrel 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/wine_barrel_01",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wine_barrel_01.glb"
+    ],
+    "bytes": 1115036,
+    "tags": [
+      "containers",
+      "barrel",
+      "wine",
+      "celler",
+      "old",
+      "worn",
+      "grape",
+      "farmhouse",
+      "farm"
+    ],
+    "meshes": 4,
+    "triangles": 10820,
+    "boundsXYZ": [
+      0.7419,
+      0.8713,
+      0.756
+    ]
+  },
+  {
+    "id": "wooden_axe_02",
+    "name": "Wooden Axe 02",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/wooden_axe_02",
+    "creator": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wooden_axe_02.glb"
+    ],
+    "bytes": 914584,
+    "tags": [
+      "props",
+      "tool",
+      "axe",
+      "weapon",
+      "hatchet",
+      "forestry",
+      "firewood",
+      "camping",
+      "hand tool",
+      "lumber",
+      "survival"
+    ],
+    "meshes": 1,
+    "triangles": 2218,
+    "boundsXYZ": [
+      0.0509,
+      0.7042,
+      0.2257
+    ]
+  },
+  {
+    "id": "wooden_barrels_01",
+    "name": "Wooden Barrels 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/wooden_barrels_01",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wooden_barrels_01.glb"
+    ],
+    "bytes": 3832804,
+    "tags": [
+      "containers",
+      "props",
+      "barrel",
+      "celler",
+      "old",
+      "worn",
+      "wood",
+      "antique",
+      "prop",
+      "maritime",
+      "colonial",
+      "cove",
+      "farmhouse",
+      "farm"
+    ],
+    "meshes": 19,
+    "triangles": 33142,
+    "boundsXYZ": [
+      4.4404,
+      0.9567,
+      3.3445
+    ]
+  },
+  {
+    "id": "wooden_bucket_01",
+    "name": "Wooden Bucket 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/wooden_bucket_01",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wooden_bucket_01.glb"
+    ],
+    "bytes": 1037828,
+    "tags": [
+      "props",
+      "containers",
+      "wooden",
+      "bucket",
+      "old",
+      "worn",
+      "wood",
+      "prop",
+      "container"
+    ],
+    "meshes": 2,
+    "triangles": 5116,
+    "boundsXYZ": [
+      0.367,
+      0.5499,
+      0.3422
+    ]
+  },
+  {
+    "id": "wooden_bucket_02",
+    "name": "Wooden Bucket 02",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/wooden_bucket_02",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wooden_bucket_02.glb"
+    ],
+    "bytes": 1192556,
+    "tags": [
+      "props",
+      "containers",
+      "old",
+      "wooden",
+      "bucket",
+      "vintage",
+      "wood",
+      "prop",
+      "worn",
+      "antique",
+      "farmhouse",
+      "colonial",
+      "maritime",
+      "container"
+    ],
+    "meshes": 3,
+    "triangles": 7252,
+    "boundsXYZ": [
+      0.6153,
+      0.3504,
+      0.6163
+    ]
+  },
+  {
+    "id": "wooden_crate_01",
+    "name": "Wooden Crate 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/wooden_crate_01",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wooden_crate_01.glb"
+    ],
+    "bytes": 1020912,
+    "tags": [
+      "containers",
+      "vintage",
+      "wood",
+      "old",
+      "wooden",
+      "fancy",
+      "colonial",
+      "chest",
+      "box",
+      "prop",
+      "antique",
+      "farmhouse",
+      "crate"
+    ],
+    "meshes": 3,
+    "triangles": 6576,
+    "boundsXYZ": [
+      0.8253,
+      0.3496,
+      0.409
+    ]
+  },
+  {
+    "id": "wooden_crate_02",
+    "name": "Wooden Crate 02",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/wooden_crate_02",
+    "creator": "James Ray Cock, Jurita Burger",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wooden_crate_02.glb"
+    ],
+    "bytes": 1023044,
+    "tags": [
+      "containers",
+      "props",
+      "vintage",
+      "wood",
+      "old",
+      "wooden",
+      "worn",
+      "colonial",
+      "commercial",
+      "maritime",
+      "chest",
+      "box",
+      "container",
+      "prop"
+    ],
+    "meshes": 2,
+    "triangles": 5176,
+    "boundsXYZ": [
+      0.5291,
+      0.464,
+      1.1663
+    ]
+  },
+  {
+    "id": "wooden_ladder",
+    "name": "Wooden Ladder",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/wooden_ladder",
+    "creator": "Miroslav Turura",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wooden_ladder.glb"
+    ],
+    "bytes": 1255040,
+    "tags": [
+      "tools",
+      "industrial",
+      "scaffolding",
+      "steps",
+      "construction",
+      "workshop",
+      "ladder",
+      "step-ladder",
+      "maintenance",
+      "utility",
+      "wooden"
+    ],
+    "meshes": 2,
+    "triangles": 8492,
+    "boundsXYZ": [
+      0.9592,
+      1.3349,
+      0.5
+    ]
+  },
+  {
+    "id": "wooden_ladder_02",
+    "name": "Wooden Ladder 02",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/wooden_ladder_02",
+    "creator": "JN_3DPRINTINGNERD",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wooden_ladder_02.glb"
+    ],
+    "bytes": 1045228,
+    "tags": [
+      "tools",
+      "wooden",
+      "step-ladder",
+      "vintage",
+      "traditional",
+      "folding",
+      "garage",
+      "freestanding"
+    ],
+    "meshes": 1,
+    "triangles": 6126,
+    "boundsXYZ": [
+      0.9895,
+      1.7222,
+      0.6181
+    ]
+  },
+  {
+    "id": "wooden_lantern_01",
+    "name": "Wooden Lantern 01",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/wooden_lantern_01",
+    "creator": "James Ray Cock",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wooden_lantern_01.glb"
+    ],
+    "bytes": 1587676,
+    "tags": [
+      "props",
+      "lighting",
+      "lantern",
+      "wooden",
+      "wood",
+      "old",
+      "worn",
+      "farmhouse",
+      "maritime",
+      "colonial",
+      "cove",
+      "prop",
+      "vintage",
+      "candle"
+    ],
+    "meshes": 3,
+    "triangles": 8321,
+    "boundsXYZ": [
+      0.221,
+      0.5301,
+      0.2347
+    ]
+  },
+  {
+    "id": "wooden_picnic_table",
+    "name": "Wooden Picnic Table",
+    "type": "3D models",
+    "pack": "03-Outdoor-Props",
+    "source": "https://polyhaven.com/a/wooden_picnic_table",
+    "creator": "Ulan Cabanilla",
+    "license": "CC0-1.0",
+    "files": [
+      "glbs/wooden_picnic_table.glb"
+    ],
+    "bytes": 1778632,
+    "tags": [
+      "furniture",
+      "seating",
+      "table",
+      "vintage",
+      "old",
+      "worn",
+      "park",
+      "bench",
+      "outdoor",
+      "weathered",
+      "countryside",
+      "outdoor seating"
+    ],
+    "meshes": 1,
+    "triangles": 10210,
+    "boundsXYZ": [
+      2.241,
+      0.746,
+      3.0223
+    ]
+  }
+]
